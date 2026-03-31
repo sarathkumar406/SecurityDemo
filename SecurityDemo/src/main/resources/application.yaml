@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: SecurityDemo
+  security:
+    user:
+      name: admin
+      password: admin@123
+  h2:
+    console:
+      enabled: true
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  app:
+    jwtSecret: mySecretKey123123dfsfsgsgsegwgsdfsdgdsgeerwjbsgsldfkjbsfbajksflsafjaj
+    jwtExpirationMs: 30000000
+
+loggin:
+  level:
+    org:
+      springframework: DEBUG
+      security: DEBUG
+      hibernate:
+        SQL: DEBUG
+  com:
+    example:
+      SecurityDemo: DEBUG
